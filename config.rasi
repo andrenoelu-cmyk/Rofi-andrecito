@@ -1,4 +1,19 @@
-/**
+configuration {
+	modes:                       "drun,run,filebrowser,window";
+	show-icons:                  true;
+	icon-theme:                  "Papirus";
+	case-sensitive:              false;
+	cycle:                       true;
+	scroll-method:                0;
+	normalize-match:             true;
+	matching:                    "normal";
+	sort:                        false;
+	disable-history:             false;
+	terminal:                    "rofi-sensible-terminal";
+	font:                        "Mono 12";
+}
+
+@theme "themes/catppuccin-mocha-default"/**
  * Rofi Config — translated for Rofi 2.0+
  * Based on original by Aditya Shakya (adi1090x)
  **/
