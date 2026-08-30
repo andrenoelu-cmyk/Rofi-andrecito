@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+i3lock -i ~/Pictures/lockscreen.jpg \
+    --indicator \
+    --radius=15 \
+    --ring-width=2 \
+    --ring-color=45475a55 \
+    --insidever-color=00000000 \
+    --insidewrong-color=00000000 \
+    --inside-color=00000000 \
+    --line-color=00000000 \
+    --separator-color=00000000 \
+    --keyhl-color=cba6f755 \
+    --bshl-color=f38ba855 \
+    --verif-color=00000000 \
+    --wrong-color=00000000
